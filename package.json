@@ -1,0 +1,23 @@
+{
+  "name": "ai-citation-readiness-study",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "Open data + reproducible method: are local businesses ready to be cited by AI? 233 GLP-1 clinics audited. By KailxLabs (kailxlabs.co).",
+  "license": "CC-BY-4.0",
+  "scripts": {
+    "plan": "tsx src/cli.ts plan",
+    "run": "tsx src/cli.ts run",
+    "extract": "tsx src/cli.ts extract",
+    "audit": "tsx src/cli.ts audit",
+    "aggregate": "tsx src/cli.ts aggregate"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "@types/node": "^22.9.0"
+  }
+}
