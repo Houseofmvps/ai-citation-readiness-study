@@ -46,7 +46,7 @@ src/engines/        adapters for the demand-side study (Claude implemented, othe
 
 ## The demand side (in progress)
 
-This study measures the supply side: whether a clinic has built the evidence an engine needs. A second study measures which clinic each engine actually names on a live query, which requires querying ChatGPT, Perplexity, Gemini, Claude, and Grok directly. The adapter interface is in `src/engines/`. The Claude adapter is implemented and verified; the others are stubbed with the doc to verify against and throw until wired, so they never emit unverified data.
+This study measures the supply side: whether a clinic has built the evidence an engine needs. A second study measures which clinic each engine actually names on a live query, which requires querying the engines directly. The adapters live in `src/engines/`. Claude (Anthropic web search), ChatGPT (OpenAI Responses + web search), Perplexity (Sonar), Gemini (google_search grounding), and Grok (xAI Responses + web search) are all wired and verified against current docs. Add the relevant API keys to `.env` and the runner queries every engine with a key, then `extract` and `aggregate` produce the share-of-model results. Google AI Overviews has no official API and is left unwired until a SERP provider is added, so it never emits guessed data.
 
 ## License
 

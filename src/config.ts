@@ -21,7 +21,7 @@ export const MODELS: Record<EngineId, string> = {
   perplexity: process.env.PERPLEXITY_MODEL ?? 'sonar',
   gemini: process.env.GEMINI_MODEL ?? 'gemini-2.0-flash',
   claude: process.env.ANTHROPIC_MODEL ?? 'claude-sonnet-4-6',
-  grok: process.env.XAI_MODEL ?? 'grok-3',
+  grok: process.env.XAI_MODEL ?? 'grok-4',
   'google-ai-overview': 'serpapi-ai-overview',
 };
 
